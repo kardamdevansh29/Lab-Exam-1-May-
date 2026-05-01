@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Lab Exam - EJS Loop with Express",
   "license": "ISC",
-  "author": "Deepak Kumar",
+  "author": "Devansh Kardam",
   "type": "commonjs",
   "main": "app.js",
   "scripts": {
